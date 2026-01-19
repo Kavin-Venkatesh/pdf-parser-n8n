@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 
-import parsepdfRouter from "./routes/parsepdf.js";
+import parsepdfRouter from "./routes/processPdf.js";
 import { loggingMiddleware, authMiddleware } from "./middlewares/auth.js";
 
 const app = express();
